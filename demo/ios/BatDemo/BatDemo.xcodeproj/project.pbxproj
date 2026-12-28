@@ -10,6 +10,8 @@
 		0742BA0C2F7DC4120084B9D5 /* Bat in Frameworks */ = {isa = PBXBuildFile; productRef = 0742BA0B2F7DC4120084B9D5 /* Bat */; };
 		0758406C2F842CD9006C57EB /* Bat in Frameworks */ = {isa = PBXBuildFile; productRef = 0758406B2F842CD9006C57EB /* Bat */; };
 		076CC4872E15FEAA004995F2 /* Bat in Frameworks */ = {isa = PBXBuildFile; productRef = 076CC4862E15FEAA004995F2 /* Bat */; };
+		0794F12230E2CAF900EA8510 /* Bat in Frameworks */ = {isa = PBXBuildFile; productRef = 0794F12130E2CAF900EA8510 /* Bat */; };
+		0794F12530E2DF3200EA8510 /* Bat in Frameworks */ = {isa = PBXBuildFile; productRef = 0794F12430E2DF3200EA8510 /* Bat */; };
 		07A299012F84385900624AF5 /* Bat in Frameworks */ = {isa = PBXBuildFile; productRef = 07A299002F84385900624AF5 /* Bat */; };
 		07F714CE2FABC12D006F9700 /* Bat in Frameworks */ = {isa = PBXBuildFile; productRef = 07F714CD2FABC12D006F9700 /* Bat */; };
 		07F714D42FABDC34006F9700 /* Bat in Frameworks */ = {isa = PBXBuildFile; productRef = 07F714D32FABDC34006F9700 /* Bat */; };
@@ -52,6 +54,8 @@
 				0742BA0C2F7DC4120084B9D5 /* Bat in Frameworks */,
 				0758406C2F842CD9006C57EB /* Bat in Frameworks */,
 				E1E0C80B2CF12778001D6D84 /* ios_voice_processor in Frameworks */,
+				0794F12530E2DF3200EA8510 /* Bat in Frameworks */,
+				0794F12230E2CAF900EA8510 /* Bat in Frameworks */,
 				E1B3E5A12E61000900915974 /* Bat in Frameworks */,
 				5A06372E2F62191D0037D526 /* Bat in Frameworks */,
 				07F714D42FABDC34006F9700 /* Bat in Frameworks */,
@@ -107,6 +111,10 @@
 			dependencies = (
 			);
 			name = BatDemo;
+			packageProductDependencies = (
+				0794F12130E2CAF900EA8510 /* Bat */,
+				0794F12430E2DF3200EA8510 /* Bat */,
+			);
 			productName = BatDemo;
 			productReference = 327699927E572962C40A7A04 /* BatDemo.app */;
 			productType = "com.apple.product-type.application";
@@ -130,7 +138,7 @@
 			mainGroup = 327692BCE8C735F3534C318E;
 			packageReferences = (
 				E1E0C8092CF12777001D6D84 /* XCRemoteSwiftPackageReference "ios-voice-processor" */,
-				07F714D22FABDC34006F9700 /* XCRemoteSwiftPackageReference "bat" */,
+				0794F12330E2DF3200EA8510 /* XCRemoteSwiftPackageReference "bat" */,
 			);
 			productRefGroup = 32769B87809678D96B1C6C55 /* Products */;
 			projectDirPath = "";
@@ -392,6 +400,14 @@
 				version = 2.2.0;
 			};
 		};
+		0794F12330E2DF3200EA8510 /* XCRemoteSwiftPackageReference "bat" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Picovoice/bat";
+			requirement = {
+				kind = exactVersion;
+				version = 2.0.0;
+			};
+		};
 		07A298FF2F84385900624AF5 /* XCRemoteSwiftPackageReference "bat" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Picovoice/bat";
@@ -463,6 +479,15 @@
 		076CC4862E15FEAA004995F2 /* Bat */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 076CC4852E15FEAA004995F2 /* XCRemoteSwiftPackageReference "bat" */;
+			productName = Bat;
+		};
+		0794F12130E2CAF900EA8510 /* Bat */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Bat;
+		};
+		0794F12430E2DF3200EA8510 /* Bat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0794F12330E2DF3200EA8510 /* XCRemoteSwiftPackageReference "bat" */;
 			productName = Bat;
 		};
 		07A299002F84385900624AF5 /* Bat */ = {
