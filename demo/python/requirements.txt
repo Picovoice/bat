@@ -1,3 +1,2 @@
-# pvbat==2.0.0
-../../binding/python/dist/pvbat-2.0.0-py3-none-any.whl
+pvbat==2.0.0
 pvrecorder==1.2.7
