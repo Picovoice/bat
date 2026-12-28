@@ -328,8 +328,8 @@ Replace `${ACCESS_KEY}` with yours obtained from [Picovoice Console](https://con
 
 ### v2.0.0 - December 28th, 2026
 
-* Bugfixes
-* Performance improvements
+* Bug fixes
+* Improved engine performance
 
 ### v1.0.0 - April 1st, 2026
 
