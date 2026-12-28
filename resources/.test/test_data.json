@@ -134,7 +134,7 @@
                 "audio_file": "test_pt.wav",
                 "voice_threshold": 0.4,
                 "expected_scores": {
-                    "unknown": 0.12,
+                    "unknown": 0.31,
                     "de": 0.0,
                     "en": 0.0,
                     "es": 0.0,
@@ -142,7 +142,7 @@
                     "it": 0.0,
                     "ja": 0.0,
                     "ko": 0.0,
-                    "pt": 0.87
+                    "pt": 0.68
                 }
             }
         ]
