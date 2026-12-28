@@ -48,7 +48,7 @@ with open(os.path.join(os.path.dirname(__file__), 'README.md'), 'r') as f:
 
 setuptools.setup(
     name="pvbat",
-    version="1.0.2",
+    version="2.0.0",
     author="Picovoice",
     author_email="hello@picovoice.ai",
     description="Bat Spoken Language Identification Engine.",
@@ -65,6 +65,6 @@ setuptools.setup(
         "Programming Language :: Python :: 3",
         "Topic :: Multimedia :: Sound/Audio :: Speech"
     ],
-    python_requires='>=3.9',
+    python_requires='>=3.10',
     keywords="Spoken Language Identification, Language Detection, Speech Recognition, Voice Recognition",
 )
