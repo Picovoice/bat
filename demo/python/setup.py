@@ -55,6 +55,6 @@ setuptools.setup(
             'bat_demo_mic=pvbatdemo.bat_demo_mic:main',
         ],
     ),
-    python_requires='>=3.9',
+    python_requires='>=3.10',
     keywords="Spoken Language Identification, Language Detection, Speech Recognition, Voice Recognition",
 )
