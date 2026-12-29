@@ -25,7 +25,7 @@ android {
 
     defaultConfig {
         applicationId "ai.picovoice.batdemo"
-        minSdkVersion 21
+        minSdkVersion 24
         targetSdkVersion defaultTargetSdkVersion
         versionCode 1
         versionName "1.0"
@@ -68,7 +68,7 @@ dependencies {
     implementation 'com.google.android.material:material:1.6.1'
     implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
     implementation 'ai.picovoice:android-voice-processor:1.0.2'
-    implementation 'ai.picovoice:bat-android:1.0.2'
+    implementation 'ai.picovoice:bat-android:2.0.0'
 }
 
 afterEvaluate {

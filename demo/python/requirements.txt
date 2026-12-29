@@ -1,2 +1,2 @@
-pvbat==1.0.2
+pvbat==2.0.0
 pvrecorder==1.2.7

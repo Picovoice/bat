@@ -5,7 +5,6 @@
 
 [![Maven Central](https://img.shields.io/maven-central/v/ai.picovoice/bat-android?label=maven-central%20%5Bandroid%5D)](https://repo1.maven.org/maven2/ai/picovoice/bat-android/)
 [![npm](https://img.shields.io/npm/v/@picovoice/bat-web?label=npm%20%5Bweb%5D)](https://www.npmjs.com/package/@picovoice/bat-web)<!-- markdown-link-check-disable-line -->
-[![CocoaPods](https://img.shields.io/cocoapods/v/Bat-iOS)](https://cocoapods.org/pods/Bat-iOS)<!-- markdown-link-check-disable-line -->
 [![PyPI](https://img.shields.io/pypi/v/pvbat)](https://pypi.org/project/pvbat/)
 
 Made in Vancouver, Canada by [Picovoice](https://picovoice.ai)
@@ -326,6 +325,11 @@ for (;;) {
 Replace `${ACCESS_KEY}` with yours obtained from [Picovoice Console](https://console.picovoice.ai/). Finally, when done release the resources using `bat.release()`.
 
 ## Releases
+
+### v2.0.0 - December 28th, 2026
+
+* Bug fixes
+* Improved engine performance
 
 ### v1.0.0 - April 1st, 2026
 
